@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .amime{
+            height: 500px;
+            width: 500px;
+            background-color: orange;
+            padding: 20px;
+           
+        }
+        .image{
+            animation-name: animate;
+            animation-duration: 4s;
+            animation-delay: 1s;
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes animate {
+       100%{
+        transform: translate(-10);
+        transition: .4s linear;
+       }
+        }
+    </style>
+</head>
+<body>
+    <div class="amime">
+        <img src="./assets/bg3 (1).jpg" class="image" alt="">
+        <p style="width: 50%;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, eum.
+
+        </p>
+    </div>
+</body>
+</html>

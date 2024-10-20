@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body> 
+    <nav class="navbar navbar-expand-lg navbar-light  py-3  position-fixed w-100 top-0 "  style=" background-color: rgba(62, 62, 231, 0.877);">
+        <div class="container-fluid">
+          <div><img src="/assets/logo-big-light.png" alt="" width="100%" height="45"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon "></span>
+          </button>
+          <div class="collapse navbar-collapse " style="justify-content: space-evenly;" id="navbarSupportedContent">
+            <ul class="navbar-nav m-auto   justify-content-center mb-2 mb-lg-0 ">
+              <li class="nav-item">
+                <a class="nav-link active  text-white" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="About Us.html">About Us</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link text-white dropdown-toggle"  href="FAQ" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  FAQ
+                </a>
+                <!-- <ul class="dropdown-menu text-white bg--dark" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul> -->
+              </li>
+              <!-- <li class="nav-item">
+                <a class="nav-link active text-white" href="#" >Disabled</a> 
+              </li>  
+             -->
+            </ul> 
+          
+            <ul  class=" mb-2 mb-lg-0 ">
+              <li class="nav-link">  
+                <!-- <a class="btn bg-  text-white" href="register.html" role="button" style="background-color:  rgba(8, 8, 173, 0.884);">Register</a>  -->
+                <a class="btn btn- text-white" href="login.html" role="button" style="background-color: rgba(22, 22, 160, 0.884);">Log in</a>
+              </li>
+            </ul>
+           
+          </div>
+        </div>
+        
+      </nav>   
+
+      <section style="background-color: rgb(45, 45, 163); height: 1000px;">
+        <div class="container text">
+            <div class="row text-white px-5"> 
+               
+                <div class="col-lg-6 mt-5 pt-5"> 
+                    <div class="text-center pt-5 mt-5"><img src="/assets/logo-small-dark.png" alt="" height="" width="80%"></div>
+                </div>
+                <div class="col-lg-6 mt-5 pt-5">  
+                    <div class="text-center pt-5 mt-3"><h1>Sign-in</h1></div>
+                    <div class="mb-3">
+                        <label for="formGroupExampleInput" class="first name">First Name</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput" placeholder="First Name">
+                      </div>
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput2" class="Last Name">Last Name</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput2" placeholder="Last Name">
+                      </div> 
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput" class="email address">Email address</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput" placeholder=" Enter your email address">
+                      </div>
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput2" class="mobile">Mobile</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput2" placeholder="Enter your mobile">
+                      </div>
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput" class="Country">Country</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Select your country">
+                      </div>
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput2" class="Counrency">Counrency</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput2" placeholder="Select your currency">
+                      </div>
+                      <div class="mb-3">
+                        <label for="formGroupExampleInput" class="Passward">Passward</label>
+                        <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Input Passward">
+                      </div>
+                      <div class="mb-3"> 
+                        <div class="position-relative">
+                        <label for="formGroupExampleInput2" class="Confirm Passward"></label>
+                       <input type="text" class="form-control position-relative" id="formGroupExampleInput2" placeholder="Confirm Passward" > 
+                      </div>
+                        <div class=" trash"><i class="fas fa-eye text-dark"></i> </div>
+                      </div> 
+
+                       <div class="form-check doom">
+                            <input class="form-check-input" type="checkbox" id="gridCheck">
+                            <label class="form-check-label" for="gridCheck">
+                              I agree with <span><a href="terms.html">Terms and condition</a></span>
+                            </label>
+                          </div>
+                       
+                </div>
+            </div>
+        </div>
+      </section>
+
+
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.js" integrity="sha512-5FvlLK9/1zFkolsL3agoJESBOWEd1gEzY1/Ul5Qw9cTMiPf/tiZoFD10DB9rQLK/rBBUfXECkG6ZaV7RXkcWNw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
